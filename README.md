@@ -21,19 +21,19 @@ Backend Engineer at @ [Continero](https://github.com/Continero) · Web Applicati
 <!--START_SECTION:waka-->
 ```text
 💬 Languages
-Java          ██████░░░░░░░░░░░░░░░░░░░  25.69 %
-C#            ██████░░░░░░░░░░░░░░░░░░░  24.65 %
-Markdown      ███░░░░░░░░░░░░░░░░░░░░░░  13.46 %
-JavaScript    ██░░░░░░░░░░░░░░░░░░░░░░░   7.44 %
-HTML          █░░░░░░░░░░░░░░░░░░░░░░░░   4.39 %
-JSON          █░░░░░░░░░░░░░░░░░░░░░░░░   3.67 %
+Java          ██████░░░░░░░░░░░░░░░░░░░  24.92 %
+C#            ██████░░░░░░░░░░░░░░░░░░░  24.62 %
+Markdown      ████░░░░░░░░░░░░░░░░░░░░░  14.33 %
+JavaScript    ██░░░░░░░░░░░░░░░░░░░░░░░   7.23 %
+HTML          █░░░░░░░░░░░░░░░░░░░░░░░░   4.26 %
+JSON          █░░░░░░░░░░░░░░░░░░░░░░░░   3.58 %
 
 🤖 How I code
-Coding        ██████████████░░░░░░░░░░░  55.31 %
-AI Coding     ███████████░░░░░░░░░░░░░░  44.05 %
+Coding        █████████████░░░░░░░░░░░░  53.79 %
+AI Coding     ███████████░░░░░░░░░░░░░░  45.59 %
 ```
 
-<sub>Updated daily from WakaTime · last run 22/11/2026 13:57 UTC</sub>
+<sub>Updated daily from WakaTime · last run 10/12/2026 21:53 UTC</sub>
 <!--END_SECTION:waka-->
 
 </br>
